@@ -1,0 +1,6 @@
+WEBSITE/
+├── index.html
+├── style.css
+├── script.js
+├── profile/
+└── assets/

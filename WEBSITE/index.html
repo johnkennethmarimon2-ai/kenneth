@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>John Kenneth Marimon — BSIT Student &amp; Aspiring Software Developer</title>
+  <meta name="description"
+    content="Personal portfolio of John Kenneth Marimon, a third-year Bachelor of Science in Information Technology (BSIT) student and aspiring software developer." />
+  <meta name="author" content="John Kenneth Marimon" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+
+  <!-- Modern Typography: Plus Jakarta Sans, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Apply saved theme before paint to prevent flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("jkm-theme");
+        var preferred = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", saved || preferred);
+      } catch (e) { }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="John Kenneth Marimon Home">
+        <span class="brand-mark" aria-hidden="true">JKM</span>
+        <span class="brand-text">
+          <span class="brand-name">John Kenneth Marimon</span>
+          <span class="brand-sub">BSIT · 3rd Year</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#journey" class="nav-link">Journey</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle color theme"
+          title="Switch between light and dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="mobileNav">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <nav class="mobile-nav-links" aria-label="Mobile navigation">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About Me</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#journey" class="mobile-link">My Journey</a>
+        <a href="#achievements" class="mobile-link">Achievements</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ==================== 1. HOME / HERO ==================== -->
+    <section id="home" class="hero section">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>BSIT · 3rd Year College Student</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hello, I'm <span class="text-gradient">John Kenneth Marimon.</span>
+          </h1>
+
+          <p class="hero-role">Aspiring IT Professional &amp; Future Software Developer</p>
+
+          <p class="hero-description">
+            I'm a third-year BSIT student passionate about technology, programming, and creating digital
+            solutions. I'm continuously learning, exploring new technologies, and developing my skills
+            through academic projects and hands-on experiences.
+          </p>
+
+          <blockquote class="hero-quote">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <p>Every line of code is another opportunity to learn, create, and improve.</p>
+          </blockquote>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#about" class="btn btn-secondary">
+              <span>About Me</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img src="./assets/profile.jpg" alt="Portrait of John Kenneth Marimon" class="portrait-img" width="768"
+                height="1024" />
+            </div>
+            <div class="portrait-meta">
+              <div>
+                <p class="meta-label">Program</p>
+                <p class="meta-value">B.S. in Information Technology</p>
+              </div>
+              <span class="meta-badge">3rd Year</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT ME ==================== -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title">Building a strong foundation in software &amp; IT.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy card reveal">
+            <p>
+              I'm John Kenneth Marimon, a third-year Bachelor of Science in Information Technology
+              student. I am interested in software development, web development, database management,
+              and information technology.
+            </p>
+            <p>
+              I enjoy learning new programming languages, solving problems, and building projects that
+              help me improve my technical and creative skills.
+            </p>
+            <p>
+              My goal is to become a skilled IT professional who can develop useful, reliable, and
+              innovative technology solutions.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal" data-delay="100">
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Software Development</h3>
+                <p>Designing structured desktop and academic applications focused on reliability and usability.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                  <path d="M8 21h8M12 17v4"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Web Development</h3>
+                <p>Crafting responsive interfaces and full-stack features using modern web technologies.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Database Management</h3>
+                <p>Modeling relational schemas, queries, and structured data storage with MySQL.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83">
+                  </path>
+                </svg>
+              </div>
+              <div>
+                <h3>IoT &amp; Emerging Tech</h3>
+                <p>Exploring hardware-software integration and sensor-driven monitoring systems.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. PROJECTS ==================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Projects</span>
+          <h2 class="section-title">Featured Project</h2>
+          <p class="section-subtitle">
+            Web system built and hosted locally in my Laravel Herd environment.
+          </p>
+        </div>
+
+        <!--
+          [EDITABLE PROJECTS]
+          To add more projects, duplicate an <article class="project-card"> block below
+          and update its title, description, technologies, and View Project link.
+        -->
+        <div class="projects-grid">
+          <!-- Project 1: Herd Live Site (crud2.test) -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-tag">Herd &middot; Laravel App</span>
+              <span class="project-index">01</span>
+            </div>
+            <h3 class="project-title">Marimon Barangay Management System</h3>
+            <p class="project-desc">
+              A role-based barangay management portal running on Laravel Herd, featuring dynamic
+              dashboards, purok and member records, reports, role permissions, and activity logs.
+            </p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>Laravel</li>
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>Inertia</li>
+              <li>SQLite</li>
+            </ul>
+            <div class="project-footer">
+              <span class="project-status">Herd: crud2.test</span>
+              <a class="project-link" href="http://crud2.test" target="_blank" rel="noopener noreferrer">View Project
+                &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. SKILLS ==================== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Skills</span>
+          <h2 class="section-title">Technologies &amp; Tools I Work With</h2>
+          <p class="section-subtitle">
+            Organized by area of focus across software development, web engineering, databases, and IT tools.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1: Programming -->
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="m8 9-3 3 3 3"></path>
+                  <path d="m16 9 3 3-3 3"></path>
+                  <path d="m13 7-2 10"></path>
+                </svg>
+              </div>
+              <h3>Programming</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>Java</li>
+              <li>Python</li>
+              <li>PHP</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+
+          <!-- Category 2: Web Development -->
+          <article class="skill-card reveal" data-delay="60">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M2 12h20"></path>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                  </path>
+                </svg>
+              </div>
+              <h3>Web Development</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Laravel</li>
+            </ul>
+          </article>
+
+          <!-- Category 3: Database -->
+          <article class="skill-card reveal" data-delay="120">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+                </svg>
+              </div>
+              <h3>Database</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>MySQL</li>
+              <li>MySQL Workbench</li>
+            </ul>
+          </article>
+
+          <!-- Category 4: Tools and Technologies -->
+          <article class="skill-card reveal" data-delay="180">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
+                  </path>
+                </svg>
+              </div>
+              <h3>Tools &amp; Technologies</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>Visual Studio Code</li>
+              <li>Git and GitHub</li>
+              <li>Arduino IDE</li>
+              <li>Cisco Packet Tracer</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. MY JOURNEY ==================== -->
+    <section id="journey" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / My Journey</span>
+          <h2 class="section-title">Growth as a BSIT Student</h2>
+          <p class="section-subtitle">
+            Key milestones in my continuous path from learning core programming concepts to building complete systems.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">01</div>
+            <div class="timeline-content card">
+              <span class="timeline-step">Foundation</span>
+              <h3>Started learning programming fundamentals.</h3>
+              <p>Built an understanding of logic formulation, control structures, algorithms, and problem-solving
+                basics.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal" data-delay="60">
+            <div class="timeline-marker" aria-hidden="true">02</div>
+            <div class="timeline-content card">
+              <span class="timeline-step">Exploration</span>
+              <h3>Explored different programming languages and technologies.</h3>
+              <p>Practiced across Java, Python, PHP, JavaScript, and modern developer tooling to broaden technical
+                versatility.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal" data-delay="120">
+            <div class="timeline-marker" aria-hidden="true">03</div>
+            <div class="timeline-content card">
+              <span class="timeline-step">Systems &amp; Data</span>
+              <h3>Developed academic programming and database projects.</h3>
+              <p>Created structured information and payroll systems backed by normalized MySQL databases.</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal" data-delay="180">
+            <div class="timeline-marker" aria-hidden="true">04</div>
+            <div class="timeline-content card">
+              <span class="timeline-step">Applied Builds</span>
+              <h3>Worked on web development and IoT-based projects.</h3>
+              <p>Combined responsive web design and Laravel exploration with hardware-driven IoT monitoring concepts.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item timeline-item-current reveal" data-delay="240">
+            <div class="timeline-marker" aria-hidden="true">05</div>
+            <div class="timeline-content card">
+              <span class="timeline-step">Present</span>
+              <h3>Currently improving my technical skills as a third-year BSIT student.</h3>
+              <p>Refining software engineering practices, version control habits, and readiness for future IT
+                opportunities.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== 6. ACHIEVEMENTS ==================== -->
+    <section id="achievements" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Achievements</span>
+          <h2 class="section-title">Achievements, Certifications &amp; Activities</h2>
+          <p class="section-subtitle">
+            A dedicated space for academic milestones, training completions, and certifications.
+          </p>
+        </div>
+
+        <!--
+          [EDITABLE ACHIEVEMENTS]
+          Update the year/date fields below when ready.
+        -->
+        <div class="achievements-grid">
+          <article class="achievement-card reveal">
+            <div class="achievement-head">
+              <span class="achievement-badge">Education</span>
+              <span class="achievement-year">Year Graduated</span>
+            </div>
+            <h3>Senior High School Graduate</h3>
+            <p>
+              Graduated from Senior High School with a specialization in CSS (Computer Systems Servicing).
+            </p>
+            <div class="achievement-meta">Senior High School | Year Graduated</div>
+          </article>
+
+          <article class="achievement-card reveal" data-delay="60">
+            <div class="achievement-head">
+              <span class="achievement-badge">Training</span>
+              <span class="achievement-year">CSS</span>
+            </div>
+            <h3>Technical Skills and Training</h3>
+            <p>
+              Learned basic computer hardware servicing, troubleshooting, networking, and technical support.
+            </p>
+            <div class="achievement-meta">Computer Systems Servicing (CSS)</div>
+          </article>
+
+          <article class="achievement-card reveal" data-delay="120">
+            <div class="achievement-head">
+              <span class="achievement-badge">Activities</span>
+              <span class="achievement-year">Year / Date</span>
+            </div>
+            <h3>Academic Activities</h3>
+            <p>
+              Participated in school activities, IT-related learning experiences, and academic projects
+              that helped develop my technical and teamwork skills.
+            </p>
+            <div class="achievement-meta">School Projects and Activities | Year / Date</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CONTACT ==================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-intro">
+            <span class="section-eyebrow">06 / Contact</span>
+            <h2 class="section-title">Let's Connect!</h2>
+            <p class="contact-lead">
+              I'm always interested in learning, collaborating, and exploring new opportunities in technology.
+            </p>
+            <p class="contact-note">
+              Feel free to reach out through any of the channels below for academic collaboration,
+              project discussions, or internship opportunities.
+            </p>
+          </div>
+
+          <!--
+            [EDITABLE CONTACT LINKS]
+            Update the email address, Facebook URL, and GitHub URL below with your real links.
+          -->
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">Email</span>
+                <a href="mailto:johnkennethmarimon2@gmail.com" class="contact-value" id="emailLink">
+                  johnkennethmarimon2@gmail.com
+                </a>
+              </div>
+              <button type="button" class="copy-btn" id="copyEmailBtn" data-copy="johnkennethmarimon2@gmail.com"
+                aria-label="Copy email address">
+                Copy
+              </button>
+            </div>
+
+            <a href="https://www.facebook.com/johnkenneth.marimon.7/" target="_blank" rel="noopener noreferrer"
+              class="contact-card contact-card-link">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">Facebook</span>
+                <span class="contact-value">facebook.com/your-facebook-profile</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <a href="https://github.com/johnkennethmarimon2-ai" target="_blank" rel="noopener noreferrer"
+              class="contact-card contact-card-link">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+                  </path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/your-github-username</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">John Kenneth Marimon</p>
+        <p class="footer-course">Bachelor of Science in Information Technology (BSIT) · 3rd Year College Student</p>
+      </div>
+
+      <div class="footer-meta">
+        <p>&copy; <span id="currentYear">2026</span> John Kenneth Marimon. Built with clean HTML, CSS &amp; JavaScript.
+        </p>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT DETAILS MODAL ==================== -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog card">
+      <div class="modal-head">
+        <span class="project-tag" id="modalTag">Project</span>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">&times;</button>
+      </div>
+      <h3 class="modal-title" id="modalTitle">Project Title</h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-section">
+        <h4 class="modal-label">Key Highlights</h4>
+        <ul class="modal-highlights" id="modalHighlights"></ul>
+      </div>
+      <div class="modal-section">
+        <h4 class="modal-label">Technologies Used</h4>
+        <ul class="tech-list" id="modalTech"></ul>
+      </div>
+      <div class="modal-footer">
+        <span class="project-status" id="modalStatus"></span>
+        <button type="button" class="btn btn-secondary modal-done-btn" id="modalDoneBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FLOATING GMAIL CHATBOX WIDGET ==================== -->
+  <div class="chat-widget" id="chatWidget">
+    <div
+      class="chat-popup card"
+      id="chatPopup"
+      role="dialog"
+      aria-label="Message John Kenneth via Gmail"
+      hidden
+    >
+      <div class="chat-popup-header">
+        <div class="chat-popup-identity">
+          <span class="chat-gmail-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect x="2" y="4" width="20" height="16" rx="3" fill="#ffffff" />
+              <path d="M3.5 6.8 12 13.2l8.5-6.4" stroke="#EA4335" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M3.5 7v10.5a1.5 1.5 0 0 0 1.5 1.5h1.8V11.2L3.5 7Z" fill="#4285F4" />
+              <path d="M20.5 7v10.5a1.5 1.5 0 0 1-1.5 1.5h-1.8v-7.8l3.3-4.2Z" fill="#34A853" />
+            </svg>
+          </span>
+          <div>
+            <h3>Message via Gmail</h3>
+            <p>johnkennethmarimon2@gmail.com</p>
+          </div>
+        </div>
+        <button type="button" class="chat-popup-close" id="chatPopupClose" aria-label="Close chatbox">&times;</button>
+      </div>
+
+      <div class="chat-popup-body">
+        <div class="chat-bubble">
+          Hi! Write your message below and send it straight to <strong>johnkennethmarimon2@gmail.com</strong>.
+        </div>
+
+        <form class="chat-popup-form" id="chatWidgetForm" novalidate>
+          <div class="chat-field">
+            <label for="widgetName">Your Name</label>
+            <input type="text" id="widgetName" name="name" placeholder="Enter your name" required />
+          </div>
+          <div class="chat-field">
+            <label for="widgetReplyEmail">Your Email (optional)</label>
+            <input type="email" id="widgetReplyEmail" name="replyEmail" placeholder="you@example.com" />
+          </div>
+          <div class="chat-field">
+            <label for="widgetMessage">Message</label>
+            <textarea id="widgetMessage" name="message" rows="3" placeholder="Write your message..." required></textarea>
+          </div>
+          <div class="chat-popup-actions">
+            <button type="submit" class="btn btn-gmail chat-send-btn">Send via Gmail</button>
+            <button type="button" class="btn btn-secondary chat-mail-btn" id="widgetMailAppBtn">Mail App</button>
+          </div>
+          <span class="chat-feedback" id="widgetFeedback" role="status" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+
+    <button
+      type="button"
+      class="chat-launcher"
+      id="chatLauncher"
+      aria-expanded="false"
+      aria-controls="chatPopup"
+      aria-label="Open Gmail chatbox"
+      title="Message johnkennethmarimon2@gmail.com"
+    >
+      <svg class="launcher-icon-open" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect x="2" y="4" width="20" height="16" rx="3" fill="#ffffff" />
+        <path d="M3.5 6.8 12 13.2l8.5-6.4" stroke="#EA4335" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M3.5 7v10.5a1.5 1.5 0 0 0 1.5 1.5h1.8V11.2L3.5 7Z" fill="#4285F4" />
+        <path d="M20.5 7v10.5a1.5 1.5 0 0 1-1.5 1.5h-1.8v-7.8l3.3-4.2Z" fill="#34A853" />
+      </svg>
+      <span class="launcher-icon-close" aria-hidden="true">&times;</span>
+    </button>
+  </div>
+
+  <script src="./js/main.js"></script>
+</body>
+
+</html>
